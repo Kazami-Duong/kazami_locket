@@ -1,13 +1,1 @@
-#!name=Kazami - Locket
-#!desc=Locket personal module for Shadowrocket
-#!author=Kazami
-#!system=ios
-
-# Script mẫu chỉ giữ nguyên phản hồi RevenueCat.
-# Thay USERNAME/REPO bằng tài khoản và repository GitHub của bạn sau khi tự tải file JS lên.
-
-[Script]
-locket_revenuecat = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts|subscribers), script-path=https://raw.githubusercontent.com/USERNAME/REPO/main/js/Locket_Kazami.js, requires-body=true, max-size=-1, timeout=60
-
-[MITM]
-hostname = %APPEND% api.revenuecat.com
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>LocketGoldNMS</title></head><body style="font-family:system-ui,-apple-system,sans-serif;text-align:center;padding:50px 20px;background:#0d1117;color:#e6edf3;line-height:1.6;"><h2>đŸ›¡ï¸ LocketGoldNMS</h2><p>Ä&acirc;y l&agrave; li&ecirc;n k&#7871;t c&#7845;u h&igrave;nh d&agrave;nh ri&ecirc;ng cho &#7913;ng d&#7909;ng <b>Shadowrocket</b> tr&ecirc;n iOS.<br>Vui l&ograve;ng sao ch&eacute;p li&ecirc;n k&#7871;t v&agrave; d&aacute;n v&agrave;o:<br><br><code style="background:#161b22;padding:6px 12px;border-radius:6px;color:#58a6ff;">Shadowrocket &gt; C&#7845;u h&igrave;nh &gt; M&ocirc;-&dstrok;un &gt; C&agrave;i &#273;&#7867;t t&#7915; URL</code></p></body></html>
